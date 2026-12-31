@@ -100,23 +100,6 @@ const JobLogo = ({ job }) => {
     )
 }
 
-// Round profile picture. Drop a photo at public/avatar.jpg and it replaces the placeholder.
-const Avatar = () => {
-    const [missing, setMissing] = useState(false)
-    return (
-        <div className="avatar" aria-hidden="true">
-            {missing ? (
-                <svg viewBox="0 0 100 100">
-                    <circle cx="50" cy="38" r="18" />
-                    <path d="M14 100 C14 70 32 60 50 60 C68 60 86 70 86 100 Z" />
-                </svg>
-            ) : (
-                <img src={`${process.env.PUBLIC_URL}/avatar.jpg`} alt="" onError={() => setMissing(true)} />
-            )}
-        </div>
-    )
-}
-
 const JobCard = ({ job }) => {
     const meta = [job.kind, job.location].filter(Boolean).join(' · ')
     return (
@@ -495,7 +478,6 @@ const Journey = ({ letterClass, onFail }) => {
                             <canvas ref={canvasRef} className="journey-gl" aria-hidden="true" />
 
                             <div className="speaker" ref={wrongRef}>
-                                <Avatar />
                                 <div className={`bubble${said ? '' : ' idle'}`} key={view.active}>
                                     <span className="say">{said}</span>
                                     <span className="oops">Psst... we're driving backwards right now.</span>

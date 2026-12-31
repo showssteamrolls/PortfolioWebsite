@@ -9,7 +9,7 @@ const Home = () => {
     const [letterClass, setLetterClass] = useState('text-animate');
 
     const nameArray = " Anthony,".split("");
-    const jobArray = "aspiring data scientist.".split("");
+    const jobArray = "data scientist.".split("");
 
     useEffect(() => {
         const timerId = setTimeout(() => {
@@ -52,7 +52,7 @@ const Home = () => {
 
                     <h2>B.S Data Science</h2>
 
-                    <h2>B.S. Business Administration: Finance Concentration</h2>
+                    <h2>B.S Business Administration: Finance Concentration</h2>
 
                     <h2>Minor in Interdisciplinary AI</h2>
 
